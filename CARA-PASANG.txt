@@ -1,0 +1,9 @@
+PRIVATE ROOXY - cara memasang
+
+1. Upload SEMUA file di folder ini ke repo GitHub (index.html harus di paling atas/root).
+2. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+3. Buka https://USERNAME.github.io/NAMA-REPO di HP.
+4. Android (Chrome): menu titik tiga > "Instal aplikasi" / "Tambahkan ke layar utama".
+   iPhone (Safari): tombol Bagikan > "Tambah ke Layar Utama".
+
+Data tersimpan di browser perangkat itu saja. Pakai Setelan > Unduh cadangan secara berkala.
